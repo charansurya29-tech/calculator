@@ -1,0 +1,116 @@
+/* Basic page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+}
+
+/* Calculator box */
+.calculator {
+    width: 320px;
+    background: #222;
+    padding: 20px;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Display screen */
+#display {
+    width: 100%;
+    height: 70px;
+
+    border: none;
+    outline: none;
+
+    margin-bottom: 15px;
+    padding: 15px;
+
+    font-size: 28px;
+    text-align: right;
+
+    background: #f5f5f5;
+    border-radius: 12px;
+}
+
+/* Button layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Normal buttons */
+button {
+    height: 60px;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    background: #444;
+    color: white;
+
+    transition: 0.2s ease;
+}
+
+/* Hover effect */
+button:hover {
+    transform: scale(1.05);
+    background: #555;
+}
+
+/* Click effect */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Operator buttons */
+.operator {
+    background: #ff9500;
+}
+
+/* Clear button */
+.clear {
+    background: #e63946;
+}
+
+/* Equal button */
+.equal {
+    background: #2a9d8f;
+    grid-row: span 2;
+    height: 130px;
+}
+
+/* Zero button */
+.zero {
+    grid-column: span 2;
+}
+
+/* Responsive design */
+@media (max-width: 400px) {
+
+    .calculator {
+        width: 90%;
+    }
+
+    button {
+        height: 55px;
+    }
+
+}
